@@ -12,7 +12,7 @@ image::devspaces-arch.png[title=Red Hat OpenShift Dev Spaces Architecture (High 
 
 == Dev Spaces operator
 
-The OpenShift Dev Spaces operator managed the lifecycle of the  **Dev Spaces server** components. The following are the important points to note:
+The OpenShift Dev Spaces operator manages the lifecycle of the  **Dev Spaces server** components. The following are the important points to note:
 
 **OpenShift Dev Spaces controller**::
 Creates and controls the necessary OpenShift objects to run an OpenShift Dev Spaces instance, such as pods, services, and persistent volumes.
@@ -29,7 +29,7 @@ On a cluster with the OpenShift Dev Spaces operator installed, you will create a
 
 == Dev Workspace operator
 
-The Dev Workspace operator extends OpenShift API to provide **DevWorkspaces** objects, a Custom Resource specialized for development environment provisioning. The following are the important points to note:
+The Dev Workspace operator extends OpenShift API to provide **DevWorkspace** objects, a Custom Resource specialized for development environment provisioning. The following are the important points to note:
 
 Dev Workspace custom resource definition::
 Creates Dev Workspace OpenShift objects from **Devfile** specifications.
@@ -60,7 +60,7 @@ Serves IDE extensions. By default an embedded Open VSX registry with a limited s
 
 == User workspaces
 
-A **Workspace** is composed of Pods, Services, Ingresses, Storage Volumes, and other OpenShift objects. These resources enable developers to code, test, build, debug, and deploy applications using a web based IDE. User workspaces are web IDEs running in containers.
+A **Workspace** is composed of Pods, Services, Ingresses, Storage Volumes, and other OpenShift objects. These resources enable developers to code, test, build, debug, and deploy applications using a web-based IDE. User workspaces are web IDEs running in containers.
 
 An OpenShift Dev Spaces workspace contains the source code of the projects, persisted in an OpenShift Persistent Volume (PV). Dev Spaces components and services have read-write access to this shared directory.
 

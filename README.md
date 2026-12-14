@@ -58,7 +58,7 @@ To add a new section under a chapter create an entry in the *modules/CHAPTER/nav
     $ git checkout -b rsriniva/ch01s01
 ```
 
-6. Make your changes to the asciidoc files. Preview the generated HTML and verify that there are no rendering errors.Commit your changes to the local Git branch and push the branch to GitHub.
+6. Make your changes to the asciidoc files. Preview the generated HTML and verify that there are no rendering errors. Commit your changes to the local Git branch and push the branch to GitHub.
 ```
     $ git add .
     $ git commit -m "Added lecture content for chapter 1 section 1"
@@ -73,9 +73,9 @@ To add a new section under a chapter create an entry in the *modules/CHAPTER/nav
 
 10. Once reviewer(s) approve your PR, you should merge it into the **main** branch.
 
-11. Wait for a few minutes while the automated GitHub action publishes your changes ot the production GitHub pages website.
+11. Wait for a few minutes while the automated GitHub action publishes your changes to the production GitHub Pages website.
 
-12. Verify that your changes have been published to the production GitHub pages website at https://redhatquickcourses.github.io/devspaces-intro
+12. Verify that your changes have been published to the production GitHub Pages website at https://redhatquickcourses.github.io/devspaces-intro
 
 # Problems and Feedback
 If you run into any issues, report bugs/suggestions/improvements about this course here - https://github.com/RedHatQuickCourses/devspaces-intro/issues
